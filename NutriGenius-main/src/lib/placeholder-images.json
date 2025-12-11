@@ -1,0 +1,40 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero",
+      "description": "A vibrant spread of fresh vegetables and fruits.",
+      "imageUrl": "https://images.unsplash.com/photo-1558234608-ae0b60563965?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxmcmVzaCUyMGZvb2R8ZW58MHx8fHwxNzY1MzgxNjU2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fresh food"
+    },
+    {
+      "id": "recipe-card-1",
+      "description": "A delicious looking salad in a bowl.",
+      "imageUrl": "https://images.unsplash.com/photo-1625337904517-2b7bf4ea164e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c2FsYWQlMjBib3dsfGVufDB8fHx8MTc2NTM2OTU1NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "salad bowl"
+    },
+    {
+      "id": "recipe-card-2",
+      "description": "A pan with sizzling food.",
+      "imageUrl": "https://images.unsplash.com/photo-1743591255092-e986dda52fef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjb29raW5nJTIwcGFufGVufDB8fHx8MTc2NTQ0NTQwNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cooking pan"
+    },
+    {
+      "id": "recipe-card-3",
+      "description": "A freshly baked bread.",
+      "imageUrl": "https://images.unsplash.com/photo-1686431984547-3f46779ba98e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxiYWtlZCUyMGJyZWFkfGVufDB8fHx8MTc2NTM4OTA1M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "baked bread"
+    },
+    {
+      "id": "nutrition-search-hero",
+      "description": "An assortment of healthy foods on a table.",
+      "imageUrl": "https://images.unsplash.com/photo-1547592180-85f173990554?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxoZWFsdGh5JTIwZm9vZHxlbnwwfHx8fDE3NjUzMzA3OTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "healthy food"
+    },
+    {
+      "id": "reminders-hero",
+      "description": "A person looking at a calendar.",
+      "imageUrl": "https://images.unsplash.com/photo-1642489216436-4c5075b34d53?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjYWxlbmRhciUyMHNjaGVkdWxlfGVufDB8fHx8MTc2NTM4NTQ3NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "calendar schedule"
+    }
+  ]
+}
